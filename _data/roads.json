@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-16",
-  "next": "2026-11-23",
+  "updated": "2026-11-23",
+  "next": "2026-11-30",
   "weather": "Winter conditions on the high passes: Fergana Gateway (Ala-Bel pass) chains required, Kök-Bel road chains required.",
   "routes": [
     {
@@ -19,7 +19,7 @@
       "height": "3,184 m",
       "status": "chains",
       "label": "Chains required",
-      "note": "Low −16°C. After snowfall, traffic may go over in convoys behind the ploughs from the summit maintenance station."
+      "note": "Low −17°C. After snowfall, traffic may go over in convoys behind the ploughs from the summit maintenance station."
     },
     {
       "id": "kokbel",
@@ -28,7 +28,7 @@
       "height": "about 2,670 m",
       "status": "chains",
       "label": "Chains required",
-      "note": "Low −13°C. Most drivers take the lowland road by Kyzyl-Adyr (335 km) instead."
+      "note": "Low −14°C. Most drivers take the lowland road by Kyzyl-Adyr (335 km) instead."
     },
     {
       "id": "qarachik",
